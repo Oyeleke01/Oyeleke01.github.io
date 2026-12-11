@@ -1,0 +1,82 @@
+/* Design tokens. Change a value here and the whole site follows. See DESIGN.md. */
+
+:root {
+  color-scheme: light;
+
+  /* Type */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --text-2xl: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem);
+  --text-display: clamp(2.5rem, 1.5rem + 4.6vw, 4.75rem);
+
+  /* Colour: light */
+  --bg: #fbfbf9;
+  --surface: #ffffff;
+  --surface-2: #f4f4ef;
+  --ink: #15171c;
+  --ink-2: #474e5c;
+  --ink-3: #646b79;
+  --line: #e7e6e0;
+  --line-strong: #d3d2c9;
+  --accent: #4338ca;
+  --accent-ink: #ffffff;
+  --accent-soft: #eceeff;
+  --good: #0f7b5f;
+  --good-soft: #e3f4ee;
+  --shadow-1: 0 1px 2px rgba(21, 23, 28, 0.04), 0 12px 28px -16px rgba(21, 23, 28, 0.16);
+  --dot: rgba(21, 23, 28, 0.13);
+
+  /* Space (4px base) */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4.5rem;
+  --s-9: 7rem;
+
+  /* Shape */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 18px;
+  --r-pill: 999px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-1: 150ms;
+  --dur-2: 350ms;
+  --dur-3: 700ms;
+
+  /* Layout */
+  --container: 68rem;
+  --gutter: clamp(1.25rem, 4vw, 2rem);
+  --header-h: 4rem;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #0b0c0f;
+  --surface: #12141a;
+  --surface-2: #181b23;
+  --ink: #edeef2;
+  --ink-2: #aab0bd;
+  --ink-3: #7e8696;
+  --line: #22252e;
+  --line-strong: #323746;
+  --accent: #8b8cff;
+  --accent-ink: #0b0c0f;
+  --accent-soft: #1a1c33;
+  --good: #4fd1a5;
+  --good-soft: #10261f;
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 28px -16px rgba(0, 0, 0, 0.6);
+  --dot: rgba(237, 238, 242, 0.12);
+}
