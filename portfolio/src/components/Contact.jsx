@@ -7,7 +7,7 @@ export default function Contact() {
     <section className="section" id="contact" aria-labelledby="contact-title">
       <div className="container">
         <Reveal className="contact">
-          <p className="label">05 / Contact</p>
+          <p className="label">04 / Contact</p>
           <h2 className="contact__title" id="contact-title">
             Have a data or ML problem? Let’s talk.
           </h2>
