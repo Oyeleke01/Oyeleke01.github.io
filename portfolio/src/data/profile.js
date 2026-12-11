@@ -16,8 +16,7 @@ export const profile = {
   nav: [
     { id: 'work', label: 'Work' },
     { id: 'approach', label: 'Approach', secondary: true },
-    { id: 'experience', label: 'Experience' },
-    { id: 'skills', label: 'Skills', secondary: true },
+    { id: 'skills', label: 'Skills' },
     { id: 'contact', label: 'Contact' },
   ],
 }
@@ -151,38 +150,6 @@ export const principles = [
   {
     title: 'Ship it',
     body: 'FastAPI services, AWS deployment and small demos, so the model gets used and not only trained.',
-  },
-]
-
-export const experienceIntro =
-  'Four years of quality engineering in regulated banking and energy taught me to distrust a result until it has been verified. That is the habit I bring to machine learning.'
-
-export const experience = [
-  {
-    role: 'Test Analyst',
-    company: 'HSBC Bank',
-    period: 'Apr 2023 – Present',
-    points: [
-      'Lead test planning and execution across multiple modules in Agile delivery within a regulated bank.',
-      'Use SQL for data integration checks, plus risk analysis and defect triage, reporting risk to developers, analysts and stakeholders.',
-    ],
-  },
-  {
-    role: 'QA Analyst',
-    company: 'OVO Energy',
-    period: 'Jan 2022 – Mar 2023',
-    points: [
-      'Designed test plans, cases and scripts from business specifications.',
-      'Ran cross-browser tests and tracked defects through to closure.',
-    ],
-  },
-  {
-    role: 'Junior Test Analyst',
-    company: 'Barclays Bank',
-    period: 'Jun 2020 – Dec 2021',
-    points: [
-      'Supported test planning, traceability matrices and end-to-end testing in JIRA, working with analysts and developers.',
-    ],
   },
 ]
 
