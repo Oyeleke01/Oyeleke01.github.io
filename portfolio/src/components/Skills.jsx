@@ -4,7 +4,13 @@ import Section from './Section.jsx'
 
 export default function Skills() {
   return (
-    <Section id="skills" index="04" label="Skills" title="Tools I use, and what I have studied." tint>
+    <Section
+      id="skills"
+      index="03"
+      label="Skill set"
+      title="The skills I bring to a data science project."
+      lede="The methods and tools I use to take a model from raw data to a tested, deployed API."
+    >
       <div className="skills">
         {skills.map((group, i) => (
           <Reveal className="skills__group" key={group.group} delay={i * 60}>
